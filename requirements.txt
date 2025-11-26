@@ -1,0 +1,7 @@
+torchvision~=0.17.2
+matplotlib~=3.10.6
+numpy~=1.26.4
+scikit-learn~=1.7.2
+imageio~=2.37.2
+tqdm~=4.67.1
+torch
